@@ -2,7 +2,7 @@
 
 > **500+ voice commands • 125+ hand gestures • Air writing • Real-time hardware control**
 
-Built on top of [kishanrajput23's Jarvis](https://github.com/kishanrajput23/Jarvis-Desktop-Voice-Assistant) with a complete gesture engine, air-writing module, expanded voice task library, and a modular architecture for easy extension.
+Built JArvis with a complete gesture engine, air-writing module, expanded voice task library, and a modular architecture for easy extension.
 
 ---
 
